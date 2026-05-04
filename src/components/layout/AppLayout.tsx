@@ -4,6 +4,7 @@ import { Menu } from 'lucide-react'
 import { Sidebar } from './Sidebar'
 import { Sheet, SheetContent } from '../ui/sheet'
 import { Button } from '../ui/button'
+import { QuickEntry } from '../finance/QuickEntry'
 
 export function AppLayout() {
   const [mobileOpen, setMobileOpen] = useState(false)
@@ -45,6 +46,7 @@ export function AppLayout() {
           </div>
         </main>
       </div>
+      <QuickEntry />
     </div>
   )
 }

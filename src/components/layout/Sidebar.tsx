@@ -1,13 +1,14 @@
 import { NavLink } from 'react-router-dom'
 import {
   LayoutDashboard, TrendingUp, TrendingDown, RefreshCw,
-  DollarSign, CreditCard, Wallet, BarChart2, HelpCircle, LogOut
+  DollarSign, CreditCard, Wallet, BarChart2, HelpCircle, LogOut, ArrowDownUp,
 } from 'lucide-react'
 import { useAuth } from '../../contexts/AuthContext'
 import { cn } from '../../lib/utils'
 
 const NAV_ITEMS = [
   { to: '/', icon: LayoutDashboard, label: 'Painel Principal' },
+  { to: '/fluxo', icon: ArrowDownUp, label: 'Fluxo do Dinheiro' },
   { to: '/aportes', icon: TrendingUp, label: 'Aportes' },
   { to: '/despesas', icon: TrendingDown, label: 'Despesas' },
   { to: '/recorrentes', icon: RefreshCw, label: 'Custos Fixos' },

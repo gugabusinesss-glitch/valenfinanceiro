@@ -15,6 +15,7 @@ import { Dividas } from './pages/Dividas'
 import { Saques } from './pages/Saques'
 import { Relatorio } from './pages/Relatorio'
 import { Ajuda } from './pages/Ajuda'
+import { Fluxo } from './pages/Fluxo'
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -42,6 +43,7 @@ export default function App() {
                 }
               >
                 <Route index element={<Dashboard />} />
+                <Route path="fluxo" element={<Fluxo />} />
                 <Route path="aportes" element={<Aportes />} />
                 <Route path="despesas" element={<Despesas />} />
                 <Route path="recorrentes" element={<Recorrentes />} />
